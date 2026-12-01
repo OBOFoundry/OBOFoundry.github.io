@@ -603,6 +603,7 @@ ontologies:
   repository: https://github.com/semanticchemistry/semanticchemistry
   title: Chemical Information Ontology
   tracker: https://github.com/semanticchemistry/semanticchemistry/issues
+  uri_prefix: http://semanticscience.org/resource/CHEMINF_
   usages:
   - description: ChEMBL uses CHEMINF in the RDF download
     examples:
@@ -1046,6 +1047,36 @@ ontologies:
   repository: https://github.com/EBISPOT/clyh_ontology
   title: Clytia hemisphaerica Development and Anatomy Ontology
   tracker: https://github.com/EBISPOT/clyh_ontology/issues
+- activity_status: active
+  contact:
+    email: komalsyeda29@gmail.com
+    github: komi786
+    label: Komal Gilani
+    orcid: 0000-0001-7292-1026
+  description: CMEO (Clinical Metadata Exploration Ontology) is a semantic model for
+    representing and querying clinical cohort study metadata to support cross-study
+    discovery and metadata-driven harmonization.
+  domain: health
+  homepage: https://komi786.github.io/cmeo/
+  id: cmeo
+  layout: ontology_detail
+  license:
+    label: CC BY 4.0
+    logo: http://mirrors.creativecommons.org/presskit/buttons/80x15/png/by.png
+    url: https://creativecommons.org/licenses/by/4.0/
+  ontology_purl: http://purl.obolibrary.org/obo/cmeo.owl
+  preferredPrefix: CMEO
+  products:
+  - id: cmeo.owl
+    ontology_purl: http://purl.obolibrary.org/obo/cmeo.owl
+    title: CMEO main release
+  publications:
+  - id: https://doi.org/10.1186/s12911-025-03272-5
+    title: 'CMEO: a metadata-centric ontology for clinical studies exploration and
+      harmonization assessment'
+  repository: https://github.com/komi786/cmeo
+  title: Clinical Metadata Exploration Ontology
+  tracker: https://github.com/komi786/cmeo/issues
 - activity_status: active
   browsers:
   - label: RGD
@@ -3313,6 +3344,91 @@ ontologies:
     label: Homo sapiens
   title: Infectious Disease Ontology
   tracker: https://github.com/infectious-disease-ontology/infectious-disease-ontology/issues
+- activity_status: active
+  contact:
+    email: ximena.castro@unipd.it
+    github: XimeAixa
+    label: Ximena Aixa Castro
+    orcid: 0000-0002-9211-1255
+  dependencies:
+  - id: bfo
+  - id: cob
+  - id: go
+  - id: iao
+  - id: omo
+  - id: ro
+  description: An ontology of the structural states, transitions, functions and roles
+    of intrinsically disordered proteins and regions, including biomolecular condensates.
+  domain: chemistry and biochemistry
+  homepage: https://github.com/BioComputingUP/idpo
+  id: idpo
+  layout: ontology_detail
+  license:
+    label: CC BY 4.0
+    logo: http://mirrors.creativecommons.org/presskit/buttons/80x15/png/by.png
+    url: https://creativecommons.org/licenses/by/4.0/
+  ontology_purl: http://purl.obolibrary.org/obo/idpo.owl
+  preferredPrefix: IDPO
+  products:
+  - description: The main release of IDPO in OWL format.
+    id: idpo.owl
+    name: IDPO (OWL)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo.owl
+  - description: The main release of IDPO in OBO format.
+    id: idpo.obo
+    name: IDPO (OBO)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo.obo
+  - description: The main release of IDPO in OBO Graphs JSON format.
+    id: idpo.json
+    name: IDPO (OBO Graphs JSON)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo.json
+  - description: IDPO's own axioms only, without imported terms.
+    id: idpo/idpo-base.owl
+    name: IDPO base module (OWL)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo/idpo-base.owl
+  - description: The IDPO base module in OBO format.
+    id: idpo/idpo-base.obo
+    name: IDPO base module (OBO)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo/idpo-base.obo
+  - description: The IDPO base module in OBO Graphs JSON format.
+    id: idpo/idpo-base.json
+    name: IDPO base module (OBO Graphs JSON)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo/idpo-base.json
+  - description: IDPO with all imports merged and the full reasoned class hierarchy.
+    id: idpo/idpo-full.owl
+    name: IDPO full (OWL)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo/idpo-full.owl
+  - description: The IDPO full release in OBO format.
+    id: idpo/idpo-full.obo
+    name: IDPO full (OBO)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo/idpo-full.obo
+  - description: The IDPO full release in OBO Graphs JSON format.
+    id: idpo/idpo-full.json
+    name: IDPO full (OBO Graphs JSON)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo/idpo-full.json
+  - description: A simplified version of IDPO with only subclass and existential restriction
+      axioms.
+    id: idpo/idpo-simple.owl
+    name: IDPO simple (OWL)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo/idpo-simple.owl
+  - description: The IDPO simple release in OBO format.
+    id: idpo/idpo-simple.obo
+    name: IDPO simple (OBO)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo/idpo-simple.obo
+  - description: The IDPO simple release in OBO Graphs JSON format.
+    id: idpo/idpo-simple.json
+    name: IDPO simple (OBO Graphs JSON)
+    ontology_purl: http://purl.obolibrary.org/obo/idpo/idpo-simple.json
+  repository: https://github.com/BioComputingUP/idpo
+  title: Intrinsically Disordered Proteins Ontology
+  tracker: https://github.com/BioComputingUP/idpo/issues
+  usages:
+  - description: DisProt uses IDPO terms for the standardized annotation of intrinsically
+      disordered proteins and regions.
+    examples:
+    - description: IDPO ontology page in DisProt
+      url: https://disprot.org/ontology
+    user: https://disprot.org
 - activity_status: active
   contact:
     email: yongqunh@med.umich.edu
@@ -6699,6 +6815,7 @@ ontologies:
   - software
   title: Software ontology
   tracker: https://github.com/allysonlister/swo/issues
+  uri_prefix: http://www.ebi.ac.uk/swo/SWO_
 - activity_status: active
   contact:
     email: lynn.schriml@gmail.com
@@ -7194,9 +7311,9 @@ ontologies:
   id: uo
   layout: ontology_detail
   license:
-    label: CC BY 3.0
+    label: CC BY 4.0
     logo: http://mirrors.creativecommons.org/presskit/buttons/80x15/png/by.png
-    url: http://creativecommons.org/licenses/by/3.0/
+    url: https://creativecommons.org/licenses/by/4.0/
   ontology_purl: http://purl.obolibrary.org/obo/uo.owl
   preferredPrefix: UO
   products:
@@ -7212,6 +7329,36 @@ ontologies:
   repository: https://github.com/bio-ontology-research-group/unit-ontology
   title: Units of measurement ontology
   tracker: https://github.com/bio-ontology-research-group/unit-ontology/issues
+  usages:
+  - description: UO has been used in various OBO ontologies, including the Ontology
+      for Biomedical Investigations (OBI), The Statistical Methods Ontology (STATO),
+      and HUGO-PSI Mass spectrometry ontology (MS).
+    examples:
+    - description: 'List of ontologies using at least one UO term (See section entitled
+        "Info: Which ontologies use it?")'
+      url: http://dashboard.obofoundry.org/dashboard/uo/dashboard.html
+    - description: List of ontologies using the term "length unit" (See section entitled
+        "Ontologies that use the Class")
+      url: https://ontobee.org/ontology/UO?iri=http://purl.obolibrary.org/obo/UO_0000001
+    type: owl_import
+    user: (multiple)
+  - description: The Ontology for Biomedical Investigations (OBI) uses UO terms to
+      specify the units of measurement values recorded in investigations.
+    type: ontology
+    user: http://obi-ontology.org/
+  - description: The HUPO-PSI mass spectrometry controlled vocabulary (PSI-MS) uses
+      UO terms as the units of the quantitative terms it defines for the mzML and
+      related PSI data standards.
+    publications:
+    - id: https://www.ncbi.nlm.nih.gov/pubmed/23482073
+      title: The HUPO proteomics standards initiative- mass spectrometry controlled
+        vocabulary
+    type: ontology
+    user: https://www.psidev.info/
+  - description: STATO, the statistical methods ontology, uses UO terms to type the
+      units of the statistical measures and parameters it defines.
+    type: ontology
+    user: http://stato-ontology.org/
 - activity_status: active
   contact:
     email: jmcl@ebi.ac.uk
@@ -8325,6 +8472,7 @@ ontologies:
   repository: http://sourceforge.net/p/mamo-ontology
   title: Mathematical modeling ontology
   tracker: http://sourceforge.net/p/mamo-ontology/tickets/
+  uri_prefix: http://identifiers.org/mamo/MAMO_
 - activity_status: orphaned
   description: An ontology of physico-chemical processes, i.e. physico-chemical changes
     occurring in course of time.
@@ -8696,6 +8844,7 @@ ontologies:
     label: Homo sapiens
   title: Foundational Model of Anatomy Ontology
   tracker: https://bitbucket.org/uwsig/fma/issues
+  uri_prefix: http://purl.org/sig/ont/fma/
 - activity_status: inactive
   contact:
     email: topalis@imbb.forth.gr
