@@ -22,6 +22,7 @@ title: OBO Foundry Frequently Asked Questions
 ### Ontology display
 
 - [How do I add a custom browser for my ontology?](/faq/how-do-i-add-browser.html)
+- [How do I add an ontology logo?](/faq/how-do-i-edit-metadata.html#add-an-ontology-logo)
 - [Why is there no OBO-Format file listed for my ontology?](/faq/where-is-the-obo-file.html)
 
 ### Ontology metadata

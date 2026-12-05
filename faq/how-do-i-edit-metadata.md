@@ -62,6 +62,18 @@ A few key properties to be aware of:
 - _description_ - a short one line description of your ontology. It should state concisely what the contents of the ontology are. Don't write this like a paper abstract. You can be more verbose in the custom section below
 - _tracker_ - typically a github issues url
 
+### Add an ontology logo
+
+Set `depicted_by` in the YAML metadata at the top of your ontology's `ontology/<id>.md` file. For example, the Cell Ontology uses this entry.
+
+```yaml
+depicted_by: /images/CL-logo.jpg
+```
+
+Use a site-relative path for an image hosted in this repository or an HTTPS URL for a publicly hosted image. The URL must open the image itself. A link to a webpage that displays the image will not work.
+
+The ontology page displays the logo beside the title at a maximum height of `1em`. Use a logo that remains recognizable at that size.
+
 ### Freeform Markdown
 
 The section after the second `---` controls what goes in the main panel on your ontology page. You should include at least a one paragraph description here. You are free to put more detail, and you can use a mixture of HTML and Markdown formatting. You can even put images in here. You should not put citations, funding statements, or other information that is possible to include in the structured data.
