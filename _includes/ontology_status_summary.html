@@ -1,0 +1,30 @@
+{%- assign active = 0 -%}
+{%- assign inactive = 0 -%}
+{%- assign orphaned = 0 -%}
+{%- assign unresponsive = 0 -%}
+{%- assign obsolete = 0 -%}
+{%- assign unclassified = 0 -%}
+{%- for ontology in site.ontologies -%}
+    {%- if ontology.is_obsolete -%}
+        {%- assign obsolete = obsolete | plus: 1 -%}
+    {%- else -%}
+        {%- case ontology.activity_status -%}
+            {%- when 'active' -%}
+                {%- assign active = active | plus: 1 -%}
+            {%- when 'inactive' -%}
+                {%- assign inactive = inactive | plus: 1 -%}
+            {%- when 'orphaned' -%}
+                {%- assign orphaned = orphaned | plus: 1 -%}
+            {%- when 'unresponsive' -%}
+                {%- assign unresponsive = unresponsive | plus: 1 -%}
+            {%- else -%}
+                {%- assign unclassified = unclassified | plus: 1 -%}
+        {%- endcase -%}
+    {%- endif -%}
+{%- endfor -%}
+<p>
+    The registry lists {{ site.ontologies.size }} ontologies ({{ active }} active,
+    {{ inactive }} inactive, {{ orphaned }} orphaned, {{ unresponsive }} unresponsive,
+    and {{ obsolete }} obsolete{% if unclassified > 0 %}, with {{ unclassified }} unclassified{% endif %}).
+    <a href="/docs/OntologyStatus.html">About ontology statuses</a>
+</p>
