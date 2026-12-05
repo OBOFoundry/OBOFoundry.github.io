@@ -70,7 +70,7 @@ Set `depicted_by` in the YAML metadata at the top of your ontology's `ontology/<
 depicted_by: /images/CL-logo.jpg
 ```
 
-Use a site-relative path for an image hosted in this repository or an HTTPS URL for a publicly hosted image. The URL must open the image itself. A link to a webpage that displays the image will not work.
+For a logo hosted in this repository, put the file in `images/` and use its site-relative path, as shown above. If the logo is hosted elsewhere, use an HTTPS URL that opens the image itself.
 
 The ontology page displays the logo beside the title at a maximum height of `1em`. Use a logo that remains recognizable at that size.
 
