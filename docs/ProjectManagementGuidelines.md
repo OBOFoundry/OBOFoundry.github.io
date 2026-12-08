@@ -49,6 +49,17 @@ GO TO: [Technical Considerations](#technical-considerations) &#124; [Content Con
 ### Social Considerations
 
 - (DISCUSS) Tag your GitHub repository with the obofoundry tag so that people can find it: https://github.com/topics/obofoundry
+- Add an (optional) ontology logo
+  - Adding a logo requires editing your ontology's YAML metadata file, so please see these [instructions](https://obofoundry.org/faq/how-do-i-edit-metadata.html)). Within that file, do the following:
+    - Set `depicted_by` in the YAML metadata at the top(IS THIS CORRECT?) of your ontology's `ontology/ONT.md` file. For example, the Cell Ontology uses this entry.
+
+      ```yaml
+      depicted_by: /images/CL-logo.jpg
+      ```
+
+    - If the logo file will be hosted in this repository, put the file in `images/` and use its site-relative path, as shown above. If the logo is hosted elsewhere, use an HTTPS URL that opens the image itself. DO WE ALLOW THIS?
+
+Note: The ontology page displays the logo beside the title at a maximum height of `1em`. Use a logo that remains recognizable at that size. (NEED TO GIVE AN INDICATION OF WHAT 1em MEANS)
 
 ### Communication Considerations
 
