@@ -31,4 +31,20 @@ tags:
 - ancestry
 tracker: https://github.com/h3abionet/afpo/issues
 activity_status: active
+usages:
+- description: The H3Africa Phenotype Data Collection Toolkits (AfriGen-D) provide standard data collection forms and REDCap templates for building research databases and harmonising phenotype data across African studies. AfPO terms are integrated in the dropdown list associated with ethnicity, so that participants can be classified by population or ethnolinguistic group using standardised labels.
+  examples:
+  - description: AfPO terms available in the ethnicity dropdown of the AfriGen-D Phenotype Collection Toolkits
+    url: https://github.com/AfriGen-D/Phenotype_Collection_Toolkits
+  seeAlso: https://doi.org/10.1155/2023/6693323
+  type: classification
+  user: https://github.com/AfriGen-D
+  usages:
+- description: The eLwazi Metadata Harmonisation Tool is a web application that maps study dataset variables onto a canonical target codebook, with AI-assisted matching and manual review. Studies with population or ethnicity variables can be checked against AfPO terms; this option is off by default and is enabled from the Initialise page.
+  examples:
+  - description: AfPO check of population and ethnicity variables, enabled from the Initialise step of the app
+    url: https://github.com/atwine/metadata-harmonisation-tool-app
+  seeAlso: https://elwazi.github.io/metadata-harmonisation-tool-docs/
+  type: annotation
+  user: https://github.com/atwine/metadata-harmonisation-tool-app
 ---
