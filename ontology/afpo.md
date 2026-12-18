@@ -39,7 +39,6 @@ usages:
   seeAlso: https://doi.org/10.1155/2023/6693323
   type: classification
   user: https://github.com/AfriGen-D
-  usages:
 - description: The eLwazi Metadata Harmonisation Tool is a web application that maps study dataset variables onto a canonical target codebook, with AI-assisted matching and manual review. Studies with population or ethnicity variables can be checked against AfPO terms; this option is off by default and is enabled from the Initialise page.
   examples:
   - description: AfPO check of population and ethnicity variables, enabled from the Initialise step of the app
